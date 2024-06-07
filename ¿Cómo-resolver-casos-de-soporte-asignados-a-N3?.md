@@ -49,6 +49,10 @@ Pasos a seguir:
 
 ![image](https://github.com/DanielAlatorre01/Repositorio-PI-Prepa/assets/81396855/922622c8-07aa-41a8-8049-75bc95cc7ea3)
 
+9) Ingresando al directorio aparecerá lo siguiente donde ya aparece el archivo comprimido que te solicitan.
+
+![image](https://github.com/DanielAlatorre01/Repositorio-PI-Prepa/assets/81396855/d7fb9129-6889-4ff9-9d88-1564f1bce7fc)
+
 
 
 
