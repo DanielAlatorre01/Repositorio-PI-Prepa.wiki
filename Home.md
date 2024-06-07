@@ -1,1 +1,1 @@
-Welcome to the Repositorio-PI-Prepa wiki!
+Espacio para documentar todos los pasos a seguir para resolver los casos de soporte de Nivel 3 del habilitador de PI Prepa.
