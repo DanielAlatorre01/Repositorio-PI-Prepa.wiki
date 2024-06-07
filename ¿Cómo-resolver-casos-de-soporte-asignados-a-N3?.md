@@ -53,6 +53,7 @@ _En amarillo se marca el archivo que nos están solicitando_
 
 ![image](https://github.com/DanielAlatorre01/Repositorio-PI-Prepa/assets/81396855/9b8ac96a-7a18-49c5-b706-24d0855df465)
 
+## Corregir datos en blanco de alumnos en Mis Solicitudes (MongoDB)
 
 
 
