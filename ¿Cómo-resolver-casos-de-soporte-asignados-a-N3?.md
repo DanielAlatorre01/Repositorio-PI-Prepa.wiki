@@ -3,7 +3,7 @@
 **Frecuencia de la petición**: Baja<br>
 **Comentarios**: Lorenzo Cornejo aplicó un fix en el código que corrige el problema
 
-### Pasos a seguir:
+Pasos a seguir:
 1) Asegurarse de tener instalado el puTTY. (Aquí puedes ver cómo asegurar que tengas correctamente la instalación)
 2) Instalar el WinSCP. (Aquí puedes ver cómo asegurar que tengas correctamente la instalación)
 3) Una vez instalados los programas, lo que vas a ver en la pantalla principal de puTTY antes de conectarse es lo siguiente:
@@ -26,6 +26,13 @@
 * sudo python files_oportunidad.py 31213 1747 (primer valor es la cop y el segundo es el periodo académico)
 
 ![image](https://github.com/DanielAlatorre01/Repositorio-PI-Prepa/assets/81396855/82d49818-b8d7-4282-af86-30a8575f9c96)
+
+6) Ingresar el siguiente comando para asegurarnos que se haya descargado el archivo comprimido:
+
+* cd /opt/rh/httpd24/root/var/www/prod028ws12.itesm.mx/scripts/zipf
+
+![image](https://github.com/DanielAlatorre01/Repositorio-PI-Prepa/assets/81396855/7a913a2f-2b0b-4e9f-a032-795de468b135)
+
 
 
 
