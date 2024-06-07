@@ -5,3 +5,4 @@
 
 ### Pasos a seguir:
 1) Asegurarse de tener instalado el puTTY. (Aquí puedes ver cómo asegurar que tengas correctamente la instalación)
+2) Instalar el WinSCP. (Aquí puedes ver cómo asegurar que tengas correctamente la instalación)
