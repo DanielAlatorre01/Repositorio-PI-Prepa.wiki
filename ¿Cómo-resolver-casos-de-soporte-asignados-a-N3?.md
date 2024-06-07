@@ -20,6 +20,13 @@
 
 ![image](https://github.com/DanielAlatorre01/Repositorio-PI-Prepa/assets/81396855/00fe1e5d-b53b-411c-bd48-4d9f3d5b4376)
 
+5) Ingresar los siguientes comandos para descargar el zip del servidor con los documentos solicitados:
+
+* cd /opt/rh/httpd24/root/var/www/prod028ws12.itesm.mx/scripts
+* sudo python files_oportunidad.py 31213 1747 (primer valor es la cop y el segundo es el periodo académico)
+
+![image](https://github.com/DanielAlatorre01/Repositorio-PI-Prepa/assets/81396855/82d49818-b8d7-4282-af86-30a8575f9c96)
+
 
 
 
