@@ -6,3 +6,6 @@
 ### Pasos a seguir:
 1) Asegurarse de tener instalado el puTTY. (Aquí puedes ver cómo asegurar que tengas correctamente la instalación)
 2) Instalar el WinSCP. (Aquí puedes ver cómo asegurar que tengas correctamente la instalación)
+3) Una vez instalados los programas, lo que te vas a encontrar en puTTY es lo siguiente:
+
+![image](https://github.com/DanielAlatorre01/Repositorio-PI-Prepa/assets/81396855/a0982c38-e616-45d0-970c-eae7bed54a35)
