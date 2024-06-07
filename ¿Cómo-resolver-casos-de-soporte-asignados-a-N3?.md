@@ -41,7 +41,14 @@ Pasos a seguir:
 
 8) Una vez dentro tienes que darle clic a este ícono para abrir el siguiente directorio:
 
+* /opt/rh/httpd24/root/var/www/prod028ws12.itesm.mx/scripts/zipf
+* Ingresarlo en Abrir directorio.
+* Antes de darle aceptar tienes que darle clic en Agregar para salvarlo.
+
 ![image](https://github.com/DanielAlatorre01/Repositorio-PI-Prepa/assets/81396855/bc05d98d-d20c-4bff-baa6-6e43cbde6c4a)
+
+![image](https://github.com/DanielAlatorre01/Repositorio-PI-Prepa/assets/81396855/922622c8-07aa-41a8-8049-75bc95cc7ea3)
+
 
 
 
