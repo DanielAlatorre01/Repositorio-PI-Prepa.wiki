@@ -33,7 +33,7 @@ Pasos a seguir:
 
 ![image](https://github.com/DanielAlatorre01/Repositorio-PI-Prepa/assets/81396855/7a913a2f-2b0b-4e9f-a032-795de468b135)
 
-[i]En amarillo se marca el archivo que nos están solicitando[/i]
+_En amarillo se marca el archivo que nos están solicitando_
 
 7) Abrimos WinSCP. Ingresar las siguientes credenciales para acceder al servidor de producción:
 
@@ -51,7 +51,8 @@ Pasos a seguir:
 
 9) Ingresando al directorio aparecerá lo siguiente donde ya aparece el archivo comprimido que te solicitan.
 
-![image](https://github.com/DanielAlatorre01/Repositorio-PI-Prepa/assets/81396855/d7fb9129-6889-4ff9-9d88-1564f1bce7fc)
+![image](https://github.com/DanielAlatorre01/Repositorio-PI-Prepa/assets/81396855/9b8ac96a-7a18-49c5-b706-24d0855df465)
+
 
 
 
