@@ -12,3 +12,5 @@
 * Crear una sesión nueva y salvarla. **Ejemplo**: PI Prepa PROD
 
 ![image](https://github.com/DanielAlatorre01/Repositorio-PI-Prepa/assets/81396855/a0982c38-e616-45d0-970c-eae7bed54a35)
+
+4) Clic en open para conectarse exitosamente. Ingresar las siguientes credenciales 
