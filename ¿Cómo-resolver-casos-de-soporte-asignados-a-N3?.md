@@ -33,6 +33,19 @@ Pasos a seguir:
 
 ![image](https://github.com/DanielAlatorre01/Repositorio-PI-Prepa/assets/81396855/7a913a2f-2b0b-4e9f-a032-795de468b135)
 
+[i]En amarillo se marca el archivo que nos están solicitando[/i]
+
+7) Abrimos WinSCP. Ingresar las siguientes credenciales para acceder al servidor de producción:
+
+![image](https://github.com/DanielAlatorre01/Repositorio-PI-Prepa/assets/81396855/e6e5cf69-f3c7-466a-a05e-02957b388c04)
+
+8) Una vez dentro tienes que darle clic a este ícono para abrir el siguiente directorio:
+
+![image](https://github.com/DanielAlatorre01/Repositorio-PI-Prepa/assets/81396855/bc05d98d-d20c-4bff-baa6-6e43cbde6c4a)
+
+
+
+
 
 
 
