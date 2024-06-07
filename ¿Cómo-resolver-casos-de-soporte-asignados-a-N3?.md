@@ -1,1 +1,1 @@
-ÓO
+## Obtener los zips del servidor (Documentos de admisión y de salida)
