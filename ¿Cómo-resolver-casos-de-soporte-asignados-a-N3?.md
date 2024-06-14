@@ -55,6 +55,12 @@ _En amarillo se marca el archivo que nos están solicitando_
 
 ## Corregir datos en blanco de alumnos en Mis Solicitudes (MongoDB)
 
+1) Ingresamos a Mis Solicitudes.
+2) De acuerdo a la petición recibida por ticket, realizas la búsqueda del alumno en el buscador:
+3) Una vez que te arroja el resultado del alumno podemos ver el problema en cuestión:
+
+![image](https://github.com/DanielAlatorre01/Repositorio-PI-Prepa/assets/81396855/f6d4cb95-db9c-4977-8b51-547a5b71017b)
+
 ## Obtener documentos perdidos de solicitudes de alumnos
 
 
