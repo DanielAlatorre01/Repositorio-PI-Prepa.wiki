@@ -64,6 +64,7 @@ _En amarillo se marca el archivo que nos están solicitando_
 ## Obtener documentos perdidos de solicitudes de alumnos
 
 1) En esta situación el usuario funcional habrá compartido una lista de alumnos con el problema de haber perdido los documentos.
+<br>
 _Explicación detallada del problema:_
 
 
